@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
 const TMDB_API_KEY = import.meta.env.VITE_TMDB_API_KEY;
-const BACKEND_URL = import.meta.env.Flask_BACKEND_URL;
+const BACKEND_URL = import.meta.env.VITE_FLASK_BACKEND_URL;
 
 export default function App() {
   const [allMovies, setAllMovies] = useState([]);
